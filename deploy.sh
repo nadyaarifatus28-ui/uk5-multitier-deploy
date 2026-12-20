@@ -24,6 +24,11 @@ else
     exit 1
 fi
 
+if [[ -z "${DB_PASS:-}" || "$DB_PASS" == "GANTI_DENGAN_PASSWORD_KUAT" || "$DB_PASS" == "rahasia123" ]]; then
+  echo "[ERROR] DB_PASS di .env belum diganti dengan password yang kuat!" >&2
+  exit 1
+fi
+
 if [[ "$ID" == "ubuntu" || "$ID" == "debian" ]]; then
     echo "[INFO] Menginstall paket untuk Ubuntu/Debian... tunggu yaa"
     export DEBIAN_FRONTEND=noninteractive
