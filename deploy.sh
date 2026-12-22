@@ -24,7 +24,7 @@ for arg in "$@"; do
 done
 
 if [[ ${EUID} -ne 0 ]]; then
-    echo "[ERROR] Jalankan dengan sudo: sudo ./deploy.sh" >&2
+    echo "[ERROR] Jalankan dengan sudo: sudo bash deploy.sh" >&2
     exit 1
 fi
 
