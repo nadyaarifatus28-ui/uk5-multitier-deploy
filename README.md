@@ -6,7 +6,7 @@ Milestone 2 UK5 Sistem Operasi
 
 | No | Peran | Anggota | File |
 |----|-------|---------|------|
-| 1 | Master Installer | Muhammad Yaqut Al-Mu'tasimy | deploy.sh, 01_setup_users.sh, .env.example |
+| 1 | Master Installer | Muhammad Yaqut Al-Mu'tasimy | sudo bash deploy.sh, 01_setup_users.sh, .env.example |
 | 2 | Systemd & Aplikasi | Muhammad Al-Rizky Wijayanto | webapp.service, app.py, 03_configure_sec.sh |
 | 3 | Nginx & Database | Nur Jannah Desita | 02_install_deps.sh, nginx.conf.template, database.cnf |
 | 4 | Repo & Dokumentasi | Nadya Arifatus Zahra | README.md + diagram, health_check.sh, laporan akhir |
@@ -39,8 +39,8 @@ chmod 600 .env
 3. Jalankan installer, lalu jalankan sekali lagi untuk membuktikan idempotensi (harus tanpa error):
 
 ```bash
-sudo bash deploy.sh
-sudo bash deploy.sh
+sudo bash sudo bash deploy.sh
+sudo bash sudo bash deploy.sh
 ```
 
 4. Verifikasi:
